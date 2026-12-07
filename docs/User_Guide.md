@@ -366,6 +366,8 @@ All three parts can be switched on or off in the Options menu:
 
 ## 17. Licence
 
+Licences are issued by Paul Harrison, DJ0CU, on an ad hoc basis. Contact him at dj0cu@yahoo.com for instructions, and don't send any money before you have heard back.
+
 Open **Help → Licence…**. There are two ways to enter your licence:
 
 - **Load licence file (CALL.lic)…** – the file from the e-mail or the web site. Licence files for Simple32 for Windows also work.

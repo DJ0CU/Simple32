@@ -29,7 +29,9 @@ The browser edition is one file. There is nothing to install: open it in Chrome 
 
 ## Getting a licence
 
-Licences are issued by Paul Harrison, DJ0CU. See https://seaglemail.com/simple32/ for details.
+Licences are issued by Paul Harrison, DJ0CU, on an ad hoc basis. Contact me at **dj0cu@yahoo.com** and I will try and get back to you with further instructions.
+
+Please don't send any money before you have heard from me.
 
 ## User guide
 
